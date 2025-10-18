@@ -1,0 +1,1 @@
+coolmath = https://raw.githubusercontent.com/comet-CS/coolmath/refs/heads/main/coolmath.neko
